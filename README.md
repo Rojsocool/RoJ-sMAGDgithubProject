@@ -1,2 +1,2 @@
 # RoJ-sMAGDgithubProject
-These are a three of the projects I've worked on this year
+These are three of the projects I've worked on this year
